@@ -8,6 +8,20 @@ This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/7dfeed1c-481a-48fe-9eee-59763d191680
 
+## GitHub Pages
+
+This app is configured to publish with GitHub Actions at:
+
+https://seungwan-woo.github.io/pi-explorer-/
+
+On every push to `main`, `.github/workflows/deploy-pages.yml` builds the Vite app and deploys the `dist` directory to GitHub Pages.
+
+Repository setting required:
+
+1. Go to **Settings > Pages**.
+2. Set **Build and deployment > Source** to **GitHub Actions**.
+3. Push to `main` or run the **Deploy to GitHub Pages** workflow manually.
+
 ## Run Locally
 
 **Prerequisites:**  Node.js
